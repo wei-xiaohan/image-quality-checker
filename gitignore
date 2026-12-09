@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# 图片不上传（体积大，且 VisDrone 数据集需自行下载）
+datasets/
+my_photos/
+my_photos_tune/
+test_images/
+test_images_tune/
+
+# 每次运行都会重新生成
+report/
+
+# 本地复试笔记，不公开
+interview_notes.md

@@ -1,0 +1,12 @@
+{
+  "blur_threshold": 100.0,
+  "dark_mean_threshold": 60,
+  "bright_mean_threshold": 200,
+  "overexposed_ratio_threshold": 0.2,
+  "underexposed_ratio_threshold": 0.4,
+  "duplicate_hamming_threshold": 5,
+  "min_width": 640,
+  "min_height": 480,
+  "blur_max_side": 1024,
+  "reblur_ratio_threshold": 0.3
+}
