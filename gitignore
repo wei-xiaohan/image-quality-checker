@@ -12,6 +12,3 @@ test_images_tune/
 
 # 每次运行都会重新生成
 report/
-
-# 本地复试笔记，不公开
-interview_notes.md
